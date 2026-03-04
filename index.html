@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova </title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="brand-icon"><i class="fas fa-cube"></i></span>
+                <span class="brand-text">TechNova</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-lg-3" href="#contact">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row min-vh-100 align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-content">
+                        <span class="hero-badge">Leading IT Solutions Provider</span>
+                        <h1 class="hero-title">Transform Your Business With <span class="text-primary">Innovative Technology</span></h1>
+                        <p class="hero-description">We deliver cutting-edge IT solutions that empower businesses to thrive in the digital age. From cloud computing to cybersecurity, we've got you covered.</p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-primary btn-lg">Explore Services</a>
+                            <a href="#contact" class="btn btn-outline-light btn-lg ms-2">Contact Us</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <h3 class="stat-number">10+</h3>
+                                <p class="stat-label">Years Experience</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="stat-number">500+</h3>
+                                <p class="stat-label">Projects Completed</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="stat-number">98%</h3>
+                                <p class="stat-label">Client Satisfaction</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-form-wrapper">
+                        <div class="hero-form">
+                            <h3>Get Free Consultation</h3>
+                            <p>Fill out the form and we'll get back to you within 24 hours</p>
+                            <form id="heroForm">
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <select class="form-select">
+                                        <option selected>Select Service</option>
+                                        <option value="1">Web Development</option>
+                                        <option value="2">Cloud Solutions</option>
+                                        <option value="3">Cybersecurity</option>
+                                        <option value="4">IT Consulting</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="3" placeholder="Tell us about your project"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">Request Consultation</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-main">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=500&fit=crop" alt="About TechNova">
+                        </div>
+                        <div class="about-image-accent">
+                            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&h=300&fit=crop" alt="Team working">
+                        </div>
+                        <div class="about-experience-badge">
+                            <span class="badge-number">10+</span>
+                            <span class="badge-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <span class="section-subtitle">About Us</span>
+                        <h2 class="section-title">Driving Digital Transformation Since 2014</h2>
+                        <p class="about-description">TechNova is a premier IT services company dedicated to helping businesses leverage technology for growth and innovation. With over a decade of experience, we've become a trusted partner for organizations seeking digital excellence.</p>
+                        <p class="about-description">Our team of certified professionals combines technical expertise with industry knowledge to deliver solutions that drive real business results. We believe in building long-term relationships through exceptional service and measurable outcomes.</p>
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h5>Expert Team</h5>
+                                    <p>Certified professionals with extensive industry experience</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h5>Client-Focused</h5>
+                                    <p>Tailored solutions that meet your unique business needs</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h5>Innovation First</h5>
+                                    <p>Cutting-edge technologies and forward-thinking strategies</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn-primary btn-lg mt-4">Learn More About Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section-padding bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">Our Services</span>
+                        <h2 class="section-title">Comprehensive IT Solutions</h2>
+                        <p class="section-description">We offer a wide range of IT services designed to help your business stay ahead in the rapidly evolving digital landscape.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-description">Custom web applications built with modern frameworks and technologies. From responsive websites to complex web portals.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Custom Web Development</li>
+                            <li><i class="fas fa-check"></i> E-commerce Solutions</li>
+                            <li><i class="fas fa-check"></i> Progressive Web Apps</li>
+                            <li><i class="fas fa-check"></i> API Development</li>
+                        </ul>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3 class="service-title">Cloud Solutions</h3>
+                        <p class="service-description">Scalable cloud infrastructure and migration services. We help you leverage the power of cloud computing for your business.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Cloud Migration</li>
+                            <li><i class="fas fa-check"></i> Cloud Architecture</li>
+                            <li><i class="fas fa-check"></i> DevOps Services</li>
+                            <li><i class="fas fa-check"></i> Cloud Security</li>
+                        </ul>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="service-title">Cybersecurity</h3>
+                        <p class="service-description">Protect your business with comprehensive security solutions. We safeguard your digital assets against evolving threats.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Security Audits</li>
+                            <li><i class="fas fa-check"></i> Penetration Testing</li>
+                            <li><i class="fas fa-check"></i> Compliance Management</li>
+                            <li><i class="fas fa-check"></i> 24/7 Monitoring</li>
+                        </ul>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="service-title">Mobile Development</h3>
+                        <p class="service-description">Native and cross-platform mobile applications that deliver exceptional user experiences on iOS and Android.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> iOS Development</li>
+                            <li><i class="fas fa-check"></i> Android Development</li>
+                            <li><i class="fas fa-check"></i> Cross-platform Apps</li>
+                            <li><i class="fas fa-check"></i> App Store Optimization</li>
+                        </ul>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="service-title">AI & Machine Learning</h3>
+                        <p class="service-description">Intelligent solutions powered by artificial intelligence and machine learning to automate and optimize your operations.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Predictive Analytics</li>
+                            <li><i class="fas fa-check"></i> Natural Language Processing</li>
+                            <li><i class="fas fa-check"></i> Computer Vision</li>
+                            <li><i class="fas fa-check"></i> AI Consulting</li>
+                        </ul>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="service-title">IT Consulting</h3>
+                        <p class="service-description">Strategic IT guidance and consulting to help you make informed technology decisions for your business growth.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> IT Strategy</li>
+                            <li><i class="fas fa-check"></i> Digital Transformation</li>
+                            <li><i class="fas fa-check"></i> Technology Assessment</li>
+                            <li><i class="fas fa-check"></i> Vendor Management</li>
+                        </ul>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">Testimonials</span>
+                        <h2 class="section-title">What Our Clients Say</h2>
+                        <p class="section-description">Don't just take our word for it. Here's what our clients have to say about working with TechNova.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"TechNova transformed our digital presence. Their web development team delivered a stunning website that has significantly increased our conversions. Exceptional work!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&h=100&fit=crop&crop=face" alt="Client 1">
+                            </div>
+                            <div class="author-info">
+                                <h5>Michael Johnson</h5>
+                                <p>CEO, TechStart Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Their cloud migration services were flawless. Our team now works more efficiently than ever, and we've seen a 40% reduction in infrastructure costs."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop&crop=face" alt="Client 2">
+                            </div>
+                            <div class="author-info">
+                                <h5>Sarah Williams</h5>
+                                <p>CTO, Global Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The cybersecurity audit revealed vulnerabilities we didn't know existed. TechNova's team secured our systems and continues to provide excellent ongoing support."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Client 3">
+                            </div>
+                            <div class="author-info">
+                                <h5>David Chen</h5>
+                                <p>CISO, Finance Corp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial Slider -->
+            <div class="testimonial-slider mt-5">
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="testimonial-slide text-center">
+                                <div class="quote-icon mb-3">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="slide-text">"Working with TechNova was a game-changer for our business. Their team's professionalism and technical expertise exceeded our expectations. We highly recommend their services to any organization looking to elevate their IT capabilities."</p>
+                                <div class="slide-author">
+                                    <h5>Robert Taylor</h5>
+                                    <p>Director of Operations, InnovateTech</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-slide text-center">
+                                <div class="quote-icon mb-3">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="slide-text">"The mobile app they developed for us has received outstanding reviews. Their attention to detail and commitment to delivering on time made the entire process seamless. True professionals!"</p>
+                                <div class="slide-author">
+                                    <h5>Emily Rodriguez</h5>
+                                    <p>Founder, HealthTech Startup</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-slide text-center">
+                                <div class="quote-icon mb-3">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="slide-text">"TechNova's IT consulting helped us streamline our operations and save significantly on costs. Their strategic insights have been invaluable to our growth. A truly trusted partner!"</p>
+                                <div class="slide-author">
+                                    <h5>James Anderson</h5>
+                                    <p>VP Technology, RetailMax</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-header text-center">
+                        <span class="section-subtitle">Contact Us</span>
+                        <h2 class="section-title">Let's Start a Conversation</h2>
+                        <p class="section-description">Ready to transform your business? Get in touch with us today for a free consultation.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Our Location</h5>
+                                <p>123 Tech Plaza, Suite 500<br>San Francisco, CA 94105</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Email Us</h5>
+                                <p>info@technova.com<br>support@technova.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Call Us</h5>
+                                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Working Hours</h5>
+                                <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat - Sun: Closed</p>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="name">Full Name</label>
+                                        <input type="text" class="form-control" id="name" placeholder="John Doe" required>
+                                        <div class="invalid-feedback">Please enter your name</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email">Email Address</label>
+                                        <input type="email" class="form-control" id="email" placeholder="john@example.com" required>
+                                        <div class="invalid-feedback">Please enter a valid email</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone" placeholder="+1 (555) 000-0000">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="service">Service Interested In</label>
+                                        <select class="form-select" id="service">
+                                            <option selected>Select a service</option>
+                                            <option value="web">Web Development</option>
+                                            <option value="cloud">Cloud Solutions</option>
+                                            <option value="security">Cybersecurity</option>
+                                            <option value="mobile">Mobile Development</option>
+                                            <option value="ai">AI & Machine Learning</option>
+                                            <option value="consulting">IT Consulting</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="subject">Subject</label>
+                                        <input type="text" class="form-control" id="subject" placeholder="How can we help you?" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="message">Message</label>
+                                        <textarea class="form-control" id="message" rows="5" placeholder="Tell us more about your project..." required></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter" checked>
+                                        <label class="form-check-label" for="newsletter">
+                                            Subscribe to our newsletter for updates and insights
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">Send Message <i class="fas fa-paper-plane ms-2"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="footer-about">
+                            <a href="#" class="footer-brand">
+                                <span class="brand-icon"><i class="fas fa-cube"></i></span>
+                                <span class="brand-text">TechNova</span>
+                            </a>
+                            <p class="footer-description">Your trusted partner for innovative IT solutions. We help businesses transform and thrive in the digital age with cutting-edge technology services.</p>
+                            <div class="footer-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4">
+                        <div class="footer-links">
+                            <h5>Quick Links</h5>
+                            <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">About Us</a></li>
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#testimonials">Testimonials</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="footer-links">
+                            <h5>Services</h5>
+                            <ul>
+                                <li><a href="#">Web Development</a></li>
+                                <li><a href="#">Cloud Solutions</a></li>
+                                <li><a href="#">Cybersecurity</a></li>
+                                <li><a href="#">Mobile Development</a></li>
+                                <li><a href="#">AI & Machine Learning</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="footer-links">
+                            <h5>Newsletter</h5>
+                            <p>Subscribe to our newsletter for the latest tech insights and company updates.</p>
+                            <form class="newsletter-form">
+                                <input type="email" placeholder="Enter your email">
+                                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">&copy; 2024 TechNova. All Rights Reserved.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
